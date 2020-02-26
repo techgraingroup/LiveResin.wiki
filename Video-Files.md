@@ -1,7 +1,7 @@
 - For wider browser support, please provide two identical video with different format (.mp4 and .webm).
 - Current videos already available via these links : 
-  - mp4 : https://liveresin.ubicilembu.com/static/video-7b324c76e473f98785d10533d6a06867.mp4
-  - webm : https://liveresin.ubicilembu.com/static/video-2b92c1ce6d784411a9cf0318b62cd8d0.webm
+  - [mp4](https://liveresin.ubicilembu.com/static/video-7b324c76e473f98785d10533d6a06867.mp4)
+  - [webm](https://liveresin.ubicilembu.com/static/video-2b92c1ce6d784411a9cf0318b62cd8d0.webm)
 - Download both videos
 - Rename both videos into `video.mp4` and `video.webm`
 - Put both videos inside the `./src/videos` folder
