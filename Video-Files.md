@@ -1,0 +1,3 @@
+- For wider browser support, please provide two identical video with different format (.mp4 and .webm).
+- Rename all both videos into `video.mp4` and `video.webm`
+- Put all videos inside the `./src/videos` folder
