@@ -1,4 +1,4 @@
-This project uses JSON format as its data source. Please check `./src/data/data.json` file. Items / components / page contents that depends on the data.json file are:
+This project uses JSON format as its data source. Please check `./src/data/data.json` file. Items / components / pages contents that depends on the data.json file are:
 - Main Menu
 - Footer Menu
 - Process Steps
